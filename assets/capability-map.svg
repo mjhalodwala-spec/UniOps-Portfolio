@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+  <title id="title">UniOps conceptual capability map</title>
+  <desc id="desc">A conceptual diagram showing a shared UniOps workspace connected to commerce operations, inventory, shipping, finance, workforce, and business operations.</desc>
+  <rect width="1440" height="760" fill="#f5f7fb"/>
+  <text x="96" y="92" font-family="Aptos, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3" fill="#53627a">UNIOPS · PROJECT OVERVIEW</text>
+  <text x="96" y="154" font-family="Aptos, Arial, sans-serif" font-size="46" font-weight="700" fill="#10233f">One workspace for connected operations</text>
+  <text x="96" y="196" font-family="Aptos, Arial, sans-serif" font-size="23" fill="#53627a">A portfolio-level view of the product scope</text>
+  <g stroke="#b7c4d7" stroke-width="3" fill="none">
+    <path d="M720 410 L345 300"/><path d="M720 410 L1095 300"/>
+    <path d="M720 410 L345 520"/><path d="M720 410 L1095 520"/>
+    <path d="M720 410 L720 270"/><path d="M720 410 L720 580"/>
+  </g>
+  <g font-family="Aptos, Arial, sans-serif" text-anchor="middle">
+    <rect x="520" y="350" width="400" height="120" rx="22" fill="#122b4c"/>
+    <text x="720" y="402" font-size="34" font-weight="700" fill="#ffffff">UniOps</text>
+    <text x="720" y="440" font-size="20" fill="#c7d8ee">Shared operations workspace</text>
+    <rect x="145" y="240" width="400" height="120" rx="18" fill="#ffffff" stroke="#d8e0ec" stroke-width="2"/>
+    <text x="345" y="294" font-size="28" font-weight="700" fill="#142a45">Commerce operations</text><text x="345" y="329" font-size="18" fill="#617089">Operational work in one view</text>
+    <rect x="895" y="240" width="400" height="120" rx="18" fill="#ffffff" stroke="#d8e0ec" stroke-width="2"/>
+    <text x="1095" y="294" font-size="28" font-weight="700" fill="#142a45">Inventory</text><text x="1095" y="329" font-size="18" fill="#617089">Inventory-related visibility</text>
+    <rect x="145" y="460" width="400" height="120" rx="18" fill="#ffffff" stroke="#d8e0ec" stroke-width="2"/>
+    <text x="345" y="514" font-size="28" font-weight="700" fill="#142a45">Shipping</text><text x="345" y="549" font-size="18" fill="#617089">Shipping and fulfillment context</text>
+    <rect x="895" y="460" width="400" height="120" rx="18" fill="#ffffff" stroke="#d8e0ec" stroke-width="2"/>
+    <text x="1095" y="514" font-size="28" font-weight="700" fill="#142a45">Finance</text><text x="1095" y="549" font-size="18" fill="#617089">Finance-related context</text>
+    <rect x="520" y="210" width="400" height="92" rx="18" fill="#e7effb" stroke="#c8d7ed" stroke-width="2"/>
+    <text x="720" y="267" font-size="27" font-weight="700" fill="#183b67">Workforce</text>
+    <rect x="520" y="550" width="400" height="92" rx="18" fill="#e7effb" stroke="#c8d7ed" stroke-width="2"/>
+    <text x="720" y="607" font-size="27" font-weight="700" fill="#183b67">Business operations</text>
+  </g>
+  <text x="96" y="702" font-family="Aptos, Arial, sans-serif" font-size="18" fill="#64738b">Conceptual portfolio diagram · not an application screenshot or exact product specification</text>
+</svg>
